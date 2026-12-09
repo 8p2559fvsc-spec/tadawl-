@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-08T19:11",
+  "updated": "2026-12-09T21:53",
   "disclaimer": "مؤشرات فنية آلية وليست توصية استثمارية",
   "results": [
     {
       "ticker": "2222.SR",
       "name": "أرامكو",
-      "price": 26.78,
+      "price": NaN,
       "rsi": 63.3,
-      "score": 2,
+      "score": 0,
       "signals": {
-        "فوق متوسط 50": 1,
+        "فوق متوسط 50": -1,
         "متوسط 50 فوق 200": -1,
         "RSI": 1,
         "MACD": 1,
@@ -20,11 +20,26 @@
     {
       "ticker": "2010.SR",
       "name": "سابك",
-      "price": 49.58,
+      "price": NaN,
       "rsi": 60.6,
-      "score": 2,
+      "score": 0,
       "signals": {
-        "فوق متوسط 50": 1,
+        "فوق متوسط 50": -1,
+        "متوسط 50 فوق 200": -1,
+        "RSI": 1,
+        "MACD": 1,
+        "Bollinger": 0,
+        "اختراق": 0
+      }
+    },
+    {
+      "ticker": "1211.SR",
+      "name": "معادن",
+      "price": NaN,
+      "rsi": 52.5,
+      "score": 0,
+      "signals": {
+        "فوق متوسط 50": -1,
         "متوسط 50 فوق 200": -1,
         "RSI": 1,
         "MACD": 1,
@@ -35,41 +50,11 @@
     {
       "ticker": "2280.SR",
       "name": "المراعي",
-      "price": 43.26,
+      "price": NaN,
       "rsi": 52.3,
-      "score": 2,
+      "score": 0,
       "signals": {
-        "فوق متوسط 50": 1,
-        "متوسط 50 فوق 200": -1,
-        "RSI": 1,
-        "MACD": 1,
-        "Bollinger": 0,
-        "اختراق": 0
-      }
-    },
-    {
-      "ticker": "5110.SR",
-      "name": "السعودية للكهرباء",
-      "price": 15.84,
-      "rsi": 59.1,
-      "score": 2,
-      "signals": {
-        "فوق متوسط 50": 1,
-        "متوسط 50 فوق 200": -1,
-        "RSI": 1,
-        "MACD": 1,
-        "Bollinger": 0,
-        "اختراق": 0
-      }
-    },
-    {
-      "ticker": "2082.SR",
-      "name": "أكوا",
-      "price": 172.8,
-      "rsi": 64.7,
-      "score": 2,
-      "signals": {
-        "فوق متوسط 50": 1,
+        "فوق متوسط 50": -1,
         "متوسط 50 فوق 200": -1,
         "RSI": 1,
         "MACD": 1,
@@ -80,23 +65,38 @@
     {
       "ticker": "1010.SR",
       "name": "بنك الرياض",
-      "price": 20.9,
+      "price": NaN,
       "rsi": 63.6,
-      "score": 1,
+      "score": 0,
       "signals": {
-        "فوق متوسط 50": 1,
+        "فوق متوسط 50": -1,
         "متوسط 50 فوق 200": -1,
         "RSI": 1,
         "MACD": 1,
-        "Bollinger": -1,
+        "Bollinger": 0,
         "اختراق": 0
       }
     },
     {
-      "ticker": "1211.SR",
-      "name": "معادن",
-      "price": 58.25,
-      "rsi": 52.5,
+      "ticker": "5110.SR",
+      "name": "السعودية للكهرباء",
+      "price": NaN,
+      "rsi": 59.1,
+      "score": 0,
+      "signals": {
+        "فوق متوسط 50": -1,
+        "متوسط 50 فوق 200": -1,
+        "RSI": 1,
+        "MACD": 1,
+        "Bollinger": 0,
+        "اختراق": 0
+      }
+    },
+    {
+      "ticker": "2082.SR",
+      "name": "أكوا",
+      "price": NaN,
+      "rsi": 64.7,
       "score": 0,
       "signals": {
         "فوق متوسط 50": -1,
@@ -110,7 +110,7 @@
     {
       "ticker": "4013.SR",
       "name": "سليمان الحبيب",
-      "price": 212.4,
+      "price": NaN,
       "rsi": 52.5,
       "score": 0,
       "signals": {
@@ -125,7 +125,7 @@
     {
       "ticker": "1180.SR",
       "name": "الأهلي",
-      "price": 37.1,
+      "price": NaN,
       "rsi": 46.9,
       "score": -1,
       "signals": {
@@ -140,7 +140,7 @@
     {
       "ticker": "7010.SR",
       "name": "stc",
-      "price": 41.04,
+      "price": NaN,
       "rsi": 48.1,
       "score": -1,
       "signals": {
@@ -155,7 +155,7 @@
     {
       "ticker": "1150.SR",
       "name": "الإنماء",
-      "price": 21.34,
+      "price": NaN,
       "rsi": 43.0,
       "score": -1,
       "signals": {
@@ -170,7 +170,7 @@
     {
       "ticker": "1120.SR",
       "name": "الراجحي",
-      "price": 60.7,
+      "price": NaN,
       "rsi": 42.7,
       "score": -3,
       "signals": {
