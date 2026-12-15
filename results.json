@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-13T22:24",
+  "updated": "2026-12-15T02:58",
   "disclaimer": "مؤشرات فنية آلية وليست توصية استثمارية",
   "results": [
     {
       "ticker": "2010.SR",
       "name": "سابك",
       "price": NaN,
-      "rsi": 60.7,
+      "rsi": 55.1,
       "score": 0,
       "signals": {
         "فوق متوسط 50": -1,
@@ -21,7 +21,7 @@
       "ticker": "7010.SR",
       "name": "stc",
       "price": NaN,
-      "rsi": 54.4,
+      "rsi": 51.7,
       "score": 0,
       "signals": {
         "فوق متوسط 50": -1,
@@ -36,7 +36,7 @@
       "ticker": "1211.SR",
       "name": "معادن",
       "price": NaN,
-      "rsi": 51.9,
+      "rsi": 52.1,
       "score": 0,
       "signals": {
         "فوق متوسط 50": -1,
@@ -51,7 +51,7 @@
       "ticker": "1010.SR",
       "name": "بنك الرياض",
       "price": NaN,
-      "rsi": 56.1,
+      "rsi": 56.9,
       "score": 0,
       "signals": {
         "فوق متوسط 50": -1,
@@ -66,7 +66,7 @@
       "ticker": "5110.SR",
       "name": "السعودية للكهرباء",
       "price": NaN,
-      "rsi": 54.4,
+      "rsi": 51.1,
       "score": 0,
       "signals": {
         "فوق متوسط 50": -1,
@@ -96,7 +96,7 @@
       "ticker": "1150.SR",
       "name": "الإنماء",
       "price": NaN,
-      "rsi": 43.9,
+      "rsi": 40.9,
       "score": -1,
       "signals": {
         "فوق متوسط 50": -1,
@@ -111,7 +111,7 @@
       "ticker": "4013.SR",
       "name": "سليمان الحبيب",
       "price": NaN,
-      "rsi": 45.6,
+      "rsi": 48.7,
       "score": -1,
       "signals": {
         "فوق متوسط 50": -1,
@@ -126,7 +126,7 @@
       "ticker": "2222.SR",
       "name": "أرامكو",
       "price": NaN,
-      "rsi": 64.9,
+      "rsi": 57.7,
       "score": -2,
       "signals": {
         "فوق متوسط 50": -1,
@@ -141,7 +141,7 @@
       "ticker": "1120.SR",
       "name": "الراجحي",
       "price": NaN,
-      "rsi": 40.5,
+      "rsi": 41.6,
       "score": -3,
       "signals": {
         "فوق متوسط 50": -1,
@@ -156,7 +156,7 @@
       "ticker": "1180.SR",
       "name": "الأهلي",
       "price": NaN,
-      "rsi": 42.4,
+      "rsi": 40.9,
       "score": -3,
       "signals": {
         "فوق متوسط 50": -1,
@@ -171,7 +171,7 @@
       "ticker": "2280.SR",
       "name": "المراعي",
       "price": NaN,
-      "rsi": 43.9,
+      "rsi": 45.7,
       "score": -3,
       "signals": {
         "فوق متوسط 50": -1,
